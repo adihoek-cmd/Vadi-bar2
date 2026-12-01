@@ -1102,5 +1102,33 @@ const DEFAULT_COCKTAILS = [
     ],
     steps:["Combine all in a mixing glass over ice.","Stir 30-40 rotations until well chilled.","Strain into a chilled coupe.","Garnish with a cherry."],
     notes:"Uses dry vermouth rather than sweet, because Southern Comfort already brings the sugar. Dolin Dry keeps it light and herbal. A Luxardo cherry is the natural garnish."
+  },
+  {
+    id:"c71", name:"Betsy Ross", glass:"Coupe", method:"Stir", liked:false, house:false,
+    garnish:"Orange peel",
+    source:"Classic (Harry Craddock, The Savoy Cocktail Book)",
+    mood:["classic","strong","nightcap"],
+    ingredients:[
+      {name:"Cognac", amount:"1 1/2 oz", kind:"Cognac"},
+      {name:"Ruby Port", amount:"1 1/2 oz", kind:"Port"},
+      {name:"Triple Sec", amount:"1 dash", kind:"Triple Sec"},
+      {name:"Angostura Bitters", amount:"1 dash", kind:"Angostura Bitters"},
+    ],
+    steps:["Combine all in a mixing glass over ice.","Stir 30-40 rotations until well chilled.","Strain into a chilled coupe.","Express an orange peel over the top and garnish."],
+    notes:"Equal parts brandy and Port, lifted by a dash of orange liqueur. Courvoisier VS keeps it bright; Torres 10 makes it rounder. Cockburn's Special Reserve gives it real depth. Cointreau for the triple sec."
+  },
+  {
+    id:"c72", name:"Smoky Port Manhattan", glass:"Coupe", method:"Stir", liked:false, house:true,
+    garnish:"Cherry",
+    source:"House",
+    mood:["strong","smoky","nightcap"],
+    ingredients:[
+      {name:"Rye Whiskey", amount:"1 3/4 oz", kind:"Rye Whiskey"},
+      {name:"Ruby Port", amount:"3/4 oz", kind:"Port"},
+      {name:"Angostura Bitters", amount:"1 dash", kind:"Angostura Bitters"},
+      {name:"Peated Scotch", amount:"rinse", kind:"Peated Scotch"},
+    ],
+    steps:["Rinse a chilled coupe with a little peated Scotch and discard the excess.","Combine rye, Port and bitters in a mixing glass over ice.","Stir 30-40 rotations until well chilled.","Strain into the rinsed coupe.","Garnish with a cherry."],
+    notes:"Port stands in for sweet vermouth, bringing dark-berry richness. Use Rittenhouse Bottled-in-Bond so the rye holds its ground, and Laphroaig 10 for the rinse."
   }
 ];
